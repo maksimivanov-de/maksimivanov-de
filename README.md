@@ -56,6 +56,7 @@
 
 ## Другие проекты
 
+- [Биграммы и поиск в ширину (BFS) на PySpark RDD](https://github.com/maksimivanov-de/mipt-spark-hw)
 - [Обработка логов в Apache Hive](https://github.com/maksimivanov-de/mipt-hive-hw)
 - [Hadoop Streaming и MapReduce](https://github.com/maksimivanov-de/mipt-mapreduce-hw)
 - [Анализ продаж в Apache Superset](https://github.com/maksimivanov-de/superset-lab-report)
